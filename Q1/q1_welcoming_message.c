@@ -37,23 +37,6 @@ void welcoming_message(char* message){
     }
 }
 
-void input_exit(char* input){
-
-    printf(">>> \n");
-
-    // If reading user's input fails, then : 
-    if(read(STDOUT_FILENO, input, strlen(input)) == -1){
-        perror("Error : Read failed.");
-        exit(EXIT_FAILURE);
-    }
-
-    if(input == "exit"){
-        printf("Bye Bye...");
-
-    } else {
-        printf("Please enter a valid command, such as 'exit'.");
-    }
-}
 
 /* END CODE */
 

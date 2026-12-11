@@ -48,8 +48,6 @@ int main(){
     welcoming_message("Write 'exit' to quit.\r\n");
     welcoming_message("enseash % \r\n");
 
-    input_exit();
-
     exit(EXIT_SUCCESS);
 }
 

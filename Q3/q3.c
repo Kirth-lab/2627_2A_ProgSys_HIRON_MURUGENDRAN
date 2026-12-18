@@ -75,7 +75,6 @@ void input_exit(char* input, size_t size){
 int main() {
 
     char input[128];  // fixes the maximum length of the user's command
-    int ctrl_d_read; 
  
     while (1) { 
         input_exit(input, sizeof(input));

@@ -1,12 +1,8 @@
 # 2627_2A_ProgSys_HIRON_MURUGENDRAN
-<<<<<<< Updated upstream
-=======
-
 
 # ENSEA in the Shell — TP de Programmation Système
 
 **Auteurs :** MURUGENDRAN Kirthika, HIRON Emylie (2G2 TP1)
-
 
 ## Introduction
 
@@ -38,6 +34,7 @@ Première brique du shell : l'affichage d'un message de bienvenue suivi d'un pro
 À ce stade, le programme ne lit rien et se termine juste après l'affichage. Cette fonction sera réutilisée plus tard pour afficher des phrases, afin d'éviter d'utiliser `printf`.
 
 Voici l'affichage dans le terminal : 
+
 ![alt text](imgs/q1.png)
 
 ## Q2 — Exécution d'une commande et retour au prompt
@@ -53,6 +50,7 @@ On met en place la boucle *read–eval–print* : lecture de la saisie, exécuti
 > `printf` est utilisé dans `timing()` uniquement pour afficher le résultat de `ctime()`.
 
 Voici l'affichage obtenu dans le terminal : 
+
 ![alt text](imgs/q2.png)
 
 ## Q3 — Sortie du shell (avec la commande `exit` et Ctrl+D)
@@ -69,6 +67,7 @@ Cette question gère proprement la fermeture du shell.
 > L'affichage du prompt `enseash % ` utilise `write`, car `printf` gère mal le caractère `%`. On aurait pu très réutiliser la fonction de la `Q1`.
 
 Voici l'affichage obtenu dans le terminal : 
+
 ![alt text](imgs/q3.png)
 
 ## Q4 — Affichage du code de retour dans le prompt
@@ -87,6 +86,7 @@ L'affichage des signaux (`[sign:N]`) n'a pas été correctement réalisé. Un te
 > Note : il est possible de mieux gérer les sorties et les signaux avec un `fork()` et les commandes `WIFEXITED(status)` et `WEXITSTATUS(status)` pour récupérer la sortie du processus fils qui s'est terminé normalement, et les commandes `WIFSIGNALED(status)` et `WTERMSIG(status)` si le processus fils s'est terminé par un signal.  
 
 Voici l'affichage obtenu dans le terminal : 
+
 ![alt text](imgs/q4.png)
 
 ## Q5 — Mesure du temps d'exécution
@@ -101,6 +101,7 @@ Cette question permet de calculer et d'afficher le temps d'exécution d'un proce
 - **Prompt :** il affiche désormais le format `enseash [exit:N|Tms] %` grâce à la fonction `prompt()`.
 
 Voici l'affichage obtenu dans le terminal : 
+
 ![alt text](imgs/q5.png)
 
 ## Q6 — Commande avec arguments
@@ -118,6 +119,7 @@ La détection se fait avec `strncmp(input, "fishy", 5)`, puis la vérification m
 > Limite connue (signalée dans le code) : après un appel à `fishy`, les autres commandes ne fonctionnent plus correctement. Nous pensons que le buffer de saisie n'est pas réinitialisé (ni terminé par `'\0'`) d'un tour de boucle à l'autre. 
 
 Voici l'affichage obtenu dans le terminal : 
+
 ![alt text](imgs/q6.png)
 
 ---
@@ -127,4 +129,3 @@ Voici l'affichage obtenu dans le terminal :
 Ce TP nous a permis de construire pas à pas un micro shell : affichage d'un prompt, boucle de lecture, gestion de la sortie, affichage du code de retour, puis création de processus avec `fork` et `waitpid`, et mesure du temps avec `clock_gettime`. Nous avons surtout manipulé les appels système bas niveau (`read`, `write`, `fork`, `exec`, `wait`), ce qui nous a fait comprendre pourquoi `printf` s'accorde mal avec eux.
 
 Les questions 7 à 9 (redirections `<` et `>`, pipes `|`, exécution en arrière-plan avec `&`) n'ont pas été traitées.
->>>>>>> Stashed changes

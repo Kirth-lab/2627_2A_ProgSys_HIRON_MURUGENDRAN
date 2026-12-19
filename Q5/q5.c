@@ -172,10 +172,6 @@ int main() {
                 exit(fortune()); // returns 'fortune' command prompt
             }
             
-            // Any other command : we try to execute it for real
-            execlp(input, input, (char *)NULL);
-            message("Error : command not found.\r\n");
-            exit(EXIT_FAILURE);
         }
  
         // Parent : waits for the child to finish
